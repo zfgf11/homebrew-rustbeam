@@ -7,7 +7,7 @@ cask "vectorbeam" do
   desc "Low-latency network & wireless display receiver and sender"
   homepage "https://github.com/zfgf11/vectorbeam"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "VectorBeam.app"
