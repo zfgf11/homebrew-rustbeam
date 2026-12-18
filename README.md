@@ -1,7 +1,9 @@
-# Homebrew Tap for VectorBeam
+# Homebrew Tap for RustBeam
 
-Install the VectorBeam macOS app (Apple Silicon, macOS 14+):
+Install **RustBeam Cast** and **BeamDesk** on macOS via Homebrew:
 
 ```bash
-brew install --cask zfgf11/tap/vectorbeam
+brew tap zfgf11/rustbeam
+brew install --cask rustbeam-cast
+brew install --cask beamdesk
 ```
